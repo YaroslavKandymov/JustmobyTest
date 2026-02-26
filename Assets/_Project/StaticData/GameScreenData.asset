@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 99bc8aa8ff0841ecb7357c3eddaecf54, type: 3}
+  m_Name: GameScreenData
+  m_EditorClassIdentifier: 
+  _uiUnitView: {fileID: 7901017974017649073, guid: b70a9d91f58d23045b0ca37c542e2a94, type: 3}
+  _cubeStayed:
+    m_TableReference:
+      m_TableCollectionName: GUID:3c28000e657d6c34199df4ad5bfb6d51
+    m_TableEntryReference:
+      m_KeyId: 21426401280
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _cubeDisappeared:
+    m_TableReference:
+      m_TableCollectionName: GUID:3c28000e657d6c34199df4ad5bfb6d51
+    m_TableEntryReference:
+      m_KeyId: 162589896704
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _screenBoundary:
+    m_TableReference:
+      m_TableCollectionName: GUID:3c28000e657d6c34199df4ad5bfb6d51
+    m_TableEntryReference:
+      m_KeyId: 257305669632
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _cubeThrown:
+    m_TableReference:
+      m_TableCollectionName: GUID:3c28000e657d6c34199df4ad5bfb6d51
+    m_TableEntryReference:
+      m_KeyId: 12935759720448
+      m_Key: 
+    m_FallbackState: 0
+    m_WaitForCompletion: 0
+    m_LocalVariables: []
+  _textShowTime: 0.1
+  _textExistTime: 1
+  references:
+    version: 2
+    RefIds: []
